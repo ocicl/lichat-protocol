@@ -4,7 +4,7 @@ Protocol definition and specification for the Lichat chat system
 
 |---------+--------------------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/lichat-protocol.git |
-| commit  | b6f7d9e                                                |
+| commit  | 5389d4d                                                |
 | systems | lichat-protocol                                        |
 |---------+--------------------------------------------------------|
  
